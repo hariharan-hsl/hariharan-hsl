@@ -1,14 +1,13 @@
-<!-- ====================================================== -->
-<!--        HARIHARAN HSL - ANIMATED PROFILE README v2       -->
-<!-- ====================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00C6FF,35:7B2FF7,70:F107A3,100:00C6FF&height=280&section=header&text=HARIHARAN%20HSL&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20MERN%20STACK%20%7C%20AI%20BUILDER&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00C6FF,35:7B2FF7,70:F107A3,100:00C6FF&height=280&section=header&text=HARIHARAN%20HSL&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20MERN%20STACK%20%7C%20AI%20BUILDER&descAlignY=60&descSize=17" width="100%" alt="Hariharan HSL banner"/>
 
-<img src="profile-full.png" width="420" alt="Hariharan - Full Stack MERN Developer"/>
+<br/>
 
-<h1>Hey There! I'm Hariharan </h1>
+<img src="profile-full.png" width="460" alt="Hariharan - Full Stack MERN Developer"/>
+
+<h1>Hey There! I'm Hariharan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32" alt="wave"/></h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2200&pause=700&color=00C6FF&center=true&vCenter=true&width=750&height=70&lines=Full+Stack+Developer+%F0%9F%92%BB;MERN+Stack+Engineer+%E2%9A%9B%EF%B8%8F;AI-Powered+Application+Builder+%F0%9F%A4%96;Creative+Problem+Solver+%F0%9F%A7%A0;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing animation"/>
 
@@ -16,17 +15,17 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=hariharan-hsl&label=PROFILE%20VIEWS&color=7B2FF7&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/hariharan-hsl?label=Followers&style=for-the-badge&color=00C6FF&logo=github"/>
-<img src="https://img.shields.io/github/stars/hariharan-hsl?label=Stars&style=for-the-badge&color=F107A3&logo=github"/>
+<img src="https://komarev.com/ghpvc/?username=hariharan-hsl&label=PROFILE%20VIEWS&color=7B2FF7&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/hariharan-hsl?label=Followers&style=for-the-badge&color=00C6FF&logo=github" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/hariharan-hsl?label=Stars&style=for-the-badge&color=F107A3&logo=github" alt="Stars"/>
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/hariharan2619"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:hariharanhsl366@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://wa.me/919360242015"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-<!-- Add your portfolio link: <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-View-915eff?style=for-the-badge&logo=vercel&logoColor=white"/></a> -->
+<a href="https://linkedin.com/in/hariharan2619"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:hariharanhsl366@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://wa.me/919360242015"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<!-- Add your portfolio link: <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-View-915eff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a> -->
 
 </div>
 
@@ -36,12 +35,13 @@
 
 <div align="center">
 
-<a href="#about"><img src="https://img.shields.io/badge/👨‍💻_About-0d1117?style=for-the-badge&labelColor=0d1117&color=00C6FF"/></a>
-<a href="#experience"><img src="https://img.shields.io/badge/💼_Experience-0d1117?style=for-the-badge&labelColor=0d1117&color=7B2FF7"/></a>
-<a href="#skills"><img src="https://img.shields.io/badge/🛠️_Skills-0d1117?style=for-the-badge&labelColor=0d1117&color=F107A3"/></a>
-<a href="#projects"><img src="https://img.shields.io/badge/🚀_Projects-0d1117?style=for-the-badge&labelColor=0d1117&color=00C6FF"/></a>
-<a href="#analytics"><img src="https://img.shields.io/badge/📊_Analytics-0d1117?style=for-the-badge&labelColor=0d1117&color=7B2FF7"/></a>
-<a href="#contact"><img src="https://img.shields.io/badge/📬_Contact-0d1117?style=for-the-badge&labelColor=0d1117&color=F107A3"/></a>
+<a href="#about"><img src="https://img.shields.io/badge/👨‍💻_About-0d1117?style=for-the-badge&labelColor=0d1117&color=00C6FF" alt="About"/></a>
+<a href="#experience"><img src="https://img.shields.io/badge/💼_Experience-0d1117?style=for-the-badge&labelColor=0d1117&color=7B2FF7" alt="Experience"/></a>
+<a href="#skills"><img src="https://img.shields.io/badge/🛠️_Skills-0d1117?style=for-the-badge&labelColor=0d1117&color=F107A3" alt="Skills"/></a>
+<a href="#projects"><img src="https://img.shields.io/badge/🚀_Projects-0d1117?style=for-the-badge&labelColor=0d1117&color=00C6FF" alt="Projects"/></a>
+<a href="#analytics"><img src="https://img.shields.io/badge/📊_Analytics-0d1117?style=for-the-badge&labelColor=0d1117&color=7B2FF7" alt="Analytics"/></a>
+<a href="#coding"><img src="https://img.shields.io/badge/💻_Coding-0d1117?style=for-the-badge&labelColor=0d1117&color=F107A3" alt="Coding"/></a>
+<a href="#contact"><img src="https://img.shields.io/badge/📬_Contact-0d1117?style=for-the-badge&labelColor=0d1117&color=00C6FF" alt="Contact"/></a>
 
 </div>
 
@@ -50,8 +50,10 @@
 <h2 id="about">👨‍💻 ABOUT ME</h2>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Passionate+Full+Stack+Developer;Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Passionate+Full+Stack+Developer;Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Always+Learning+New+Technologies" alt="About typing animation"/>
 </div>
+
+<br/>
 
 Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the MERN stack. I enjoy creating responsive, scalable, and user-friendly web applications, and turning real-world problems into practical digital solutions.
 
@@ -81,9 +83,9 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 ### 🔥 Currently Working On
 
 <div align="center">
-<img src="https://img.shields.io/badge/01-Healthcare%20Management-00C6FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/02-BlueShell%20Ecommerce-7B2FF7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/03-AI%20Applications-F107A3?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01-Healthcare%20Management-00C6FF?style=for-the-badge" alt="Healthcare Management"/>
+<img src="https://img.shields.io/badge/02-BlueShell%20Ecommerce-7B2FF7?style=for-the-badge" alt="BlueShell Ecommerce"/>
+<img src="https://img.shields.io/badge/03-AI%20Applications-F107A3?style=for-the-badge" alt="AI Applications"/>
 </div>
 
 <h2 align="center">⌨️ DEVELOPER TERMINAL</h2>
@@ -94,14 +96,14 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 id="experience">💼 EXPERIENCE & LEARNING JOURNEY</h2>
+<h2 id="experience">💼 EXPERIENCE &amp; LEARNING JOURNEY</h2>
 
 <table width="100%">
 <tr><th>Period</th><th>Experience</th></tr>
 <tr><td>2026</td><td>🎓 B.Tech IT, Pondicherry University</td></tr>
 <tr><td>2025 – 2026</td><td>🤖 AI-Powered Full Stack Projects, Wrench Wise Institute</td></tr>
 <tr><td>2024 – 2025</td><td>💻 MERN Stack Intern, Relie-Tech</td></tr>
-<tr><td>2023 – 2024</td><td>🎨 UI/UX Design & JavaScript Internships</td></tr>
+<tr><td>2023 – 2024</td><td>🎨 UI/UX Design &amp; JavaScript Internships</td></tr>
 <tr><td>2022</td><td>🚀 Started Information Technology Journey</td></tr>
 </table>
 
@@ -133,38 +135,38 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 <td align="center" width="50%">
 
 **🎨 Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend skills"/>
 
 </td>
 <td align="center" width="50%">
 
 **⚙️ Backend**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,flask&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,flask&theme=dark" alt="Backend skills"/>
 
 </td>
 </tr>
 <tr>
 <td align="center">
 
-**🗄️ Database & Cloud**<br/>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,oracle,firebase,aws,vercel&theme=dark"/>
+**🗄️ Database &amp; Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,oracle,firebase,aws,vercel&theme=dark" alt="Database and cloud skills"/>
 
 </td>
 <td align="center">
 
 **🔧 Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker&theme=dark" alt="Tools"/>
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://img.shields.io/badge/REST%20API-Development-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT-Authentication-7B2FF7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Redux-State%20Management-F107A3?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MVC-Architecture-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Responsive-Design-059669?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST%20API-Development-2563EB?style=for-the-badge" alt="REST API"/>
+<img src="https://img.shields.io/badge/JWT-Authentication-7B2FF7?style=for-the-badge" alt="JWT"/>
+<img src="https://img.shields.io/badge/Redux-State%20Management-F107A3?style=for-the-badge" alt="Redux"/>
+<img src="https://img.shields.io/badge/MVC-Architecture-0891B2?style=for-the-badge" alt="MVC"/>
+<img src="https://img.shields.io/badge/Responsive-Design-059669?style=for-the-badge" alt="Responsive Design"/>
 </div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -172,7 +174,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 <h2 id="projects">🚀 FEATURED PROJECTS</h2>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Ideas+Become+Projects;Projects+Become+Experience;Building+Solutions+That+Matter" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Ideas+Become+Projects;Projects+Become+Experience;Building+Solutions+That+Matter" alt="Projects typing animation"/>
 </div>
 
 <table width="100%">
@@ -181,7 +183,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 
 <div align="center">
 <h3>🏥 Healthcare Management System</h3>
-<img src="https://img.shields.io/badge/FULL%20STACK-HEALTHCARE-00C6FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FULL%20STACK-HEALTHCARE-00C6FF?style=for-the-badge" alt="Full Stack Healthcare"/>
 </div>
 
 Manage patient information, appointments, and medical records.
@@ -192,14 +194,14 @@ Manage patient information, appointments, and medical records.
 
 `React` `Node.js` `Express` `MongoDB` `JWT`
 
-<div align="center"><a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/Explore%20Project-GitHub-181717?style=for-the-badge&logo=github"/></a></div>
+<div align="center"><a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/Explore%20Project-GitHub-181717?style=for-the-badge&logo=github" alt="Explore project"/></a></div>
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 <h3>🛒 BlueShell E-commerce</h3>
-<img src="https://img.shields.io/badge/MERN%20STACK-ECOMMERCE-7B2FF7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MERN%20STACK-ECOMMERCE-7B2FF7?style=for-the-badge" alt="MERN Ecommerce"/>
 </div>
 
 Full-stack e-commerce platform with product management and secure authentication.
@@ -209,7 +211,7 @@ Full-stack e-commerce platform with product management and secure authentication
 
 `React` `Node.js` `Express` `MongoDB` `Tailwind CSS`
 
-<div align="center"><a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/Explore%20Project-GitHub-181717?style=for-the-badge&logo=github"/></a></div>
+<div align="center"><a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/Explore%20Project-GitHub-181717?style=for-the-badge&logo=github" alt="Explore project"/></a></div>
 
 </td>
 </tr>
@@ -218,7 +220,7 @@ Full-stack e-commerce platform with product management and secure authentication
 
 <div align="center">
 <h3>📈 StockPulse</h3>
-<img src="https://img.shields.io/badge/AI%20%2B%20ML-STOCK%20PREDICTION-F107A3?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20%2B%20ML-STOCK%20PREDICTION-F107A3?style=for-the-badge" alt="AI and ML stock prediction"/>
 </div>
 
 Stock prediction dashboard with technical indicators and news sentiment analysis.
@@ -228,14 +230,14 @@ Stock prediction dashboard with technical indicators and news sentiment analysis
 
 `React` `Flask` `BiLSTM` `BiGRU`
 
-<div align="center"><a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/Explore%20Project-GitHub-181717?style=for-the-badge&logo=github"/></a></div>
+<div align="center"><a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/Explore%20Project-GitHub-181717?style=for-the-badge&logo=github" alt="Explore project"/></a></div>
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 <h3>🏠 House Building Construction</h3>
-<img src="https://img.shields.io/badge/FRONTEND-WEB%20DESIGN-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FRONTEND-WEB%20DESIGN-0891B2?style=for-the-badge" alt="Frontend web design"/>
 </div>
 
 Responsive interior design website with product showcase and smooth interactions.
@@ -245,14 +247,14 @@ Responsive interior design website with product showcase and smooth interactions
 
 `HTML` `CSS` `React` `Bootstrap`
 
-<div align="center"><a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/Explore%20Project-GitHub-181717?style=for-the-badge&logo=github"/></a></div>
+<div align="center"><a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/Explore%20Project-GitHub-181717?style=for-the-badge&logo=github" alt="Explore project"/></a></div>
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1800&pause=500&color=F107A3&center=true&vCenter=true&width=700&lines=Think+%F0%9F%A7%A0;Design+%F0%9F%8E%A8;Develop+%F0%9F%92%BB;Debug+%F0%9F%94%A7;Deploy+%F0%9F%9A%80;Repeat+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1800&pause=500&color=F107A3&center=true&vCenter=true&width=700&lines=Think+%F0%9F%A7%A0;Design+%F0%9F%8E%A8;Develop+%F0%9F%92%BB;Debug+%F0%9F%94%A7;Deploy+%F0%9F%9A%80;Repeat+%E2%9C%A8" alt="Workflow animation"/>
 </div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -282,13 +284,13 @@ Responsive interior design website with product showcase and smooth interactions
 <h2 id="coding">💻 CODING PROFILES</h2>
 
 <div align="center">
-<a href="https://leetcode.com/hariharan-hsl"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="https://www.hackerrank.com/hariharan-hsl"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
-<a href="https://www.codechef.com/users/hariharan-hsl"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
-<a href="https://www.geeksforgeeks.org/user/hariharan-hsl"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
+<a href="https://leetcode.com/hariharan-hsl"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://www.hackerrank.com/hariharan-hsl"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
+<a href="https://www.codechef.com/users/hariharan-hsl"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
+<a href="https://www.geeksforgeeks.org/user/hariharan-hsl"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
 </div>
 
-<h2 id="achievements">🏆 CERTIFICATIONS & STRENGTHS</h2>
+<h2 id="achievements">🏆 CERTIFICATIONS &amp; STRENGTHS</h2>
 
 <details>
 <summary><b>🏅 Click to view certifications</b></summary>
@@ -302,11 +304,11 @@ Responsive interior design website with product showcase and smooth interactions
 </details>
 
 <div align="center">
-<img src="https://img.shields.io/badge/Problem%20Solving-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Critical%20Thinking-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Team%20Collaboration-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Adaptability-059669?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Continuous%20Learning-EA580C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Problem%20Solving-2563EB?style=for-the-badge" alt="Problem Solving"/>
+<img src="https://img.shields.io/badge/Critical%20Thinking-7C3AED?style=for-the-badge" alt="Critical Thinking"/>
+<img src="https://img.shields.io/badge/Team%20Collaboration-0891B2?style=for-the-badge" alt="Team Collaboration"/>
+<img src="https://img.shields.io/badge/Adaptability-059669?style=for-the-badge" alt="Adaptability"/>
+<img src="https://img.shields.io/badge/Continuous%20Learning-EA580C?style=for-the-badge" alt="Continuous Learning"/>
 </div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -319,9 +321,13 @@ Responsive interior design website with product showcase and smooth interactions
 
 I'm always interested in collaborating, learning new technologies, and building meaningful applications.
 
-<a href="mailto:hariharanhsl366@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/hariharan2619"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<br/><br/>
+
+<a href="mailto:hariharanhsl366@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://linkedin.com/in/hariharan2619"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/hariharan-hsl"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/><br/>
 
 📧 **hariharanhsl366@gmail.com** · 📱 **+91 9360242015** · 📍 **Tamil Nadu, India**
 
@@ -333,7 +339,7 @@ I'm always interested in collaborating, learning new technologies, and building 
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1000&color=00C6FF&center=true&vCenter=true&width=750&lines=Great+Things+Are+Built+One+Line+At+A+Time.;Keep+Coding.+Keep+Growing.+Keep+Building." alt="Animated developer quote"/>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00C6FF,35:7B2FF7,70:F107A3,100:00C6FF&height=180&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00C6FF,35:7B2FF7,70:F107A3,100:00C6FF&height=180&section=footer&animation=twinkling" width="100%" alt="Footer banner"/>
 
 <h3>⭐ THANKS FOR VISITING MY PROFILE! ⭐</h3>
 
