@@ -8,7 +8,7 @@
 
 <img src="profile-circle.png" width="170" alt="Hariharan Profile"/>
 
-<h1>Hey There! I'm Hariharan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32" alt="wave"/></h1>
+<h1>Hey There! I'm Hariharan <img src="profile-full.png" width="420" alt="Hariharan - Full Stack MERN Developer"/></h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2200&pause=700&color=00C6FF&center=true&vCenter=true&width=750&height=70&lines=Full+Stack+Developer+%F0%9F%92%BB;MERN+Stack+Engineer+%E2%9A%9B%EF%B8%8F;AI-Powered+Application+Builder+%F0%9F%A4%96;Creative+Problem+Solver+%F0%9F%A7%A0;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing animation"/>
 
