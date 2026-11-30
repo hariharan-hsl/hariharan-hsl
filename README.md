@@ -1,3 +1,10 @@
+<!-- ====================================================== -->
+<!--          HARIHARAN HSL - ANIMATED PROFILE README        -->
+<!-- ====================================================== -->
+<!-- Required files in repo root / assets folder:            -->
+<!--   profile-full.png, assets/status.svg,                  -->
+<!--   assets/divider.svg, assets/skills-marquee.svg         -->
+<!-- ====================================================== -->
 
 <div align="center">
 
