@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hariharan HSL — GSAP Animation Showcase</title>
+<meta name="description" content="GSAP animation showcase — gold medals, shake functionality, marquee and scroll reveals for Hariharan HSL">
+<!-- GSAP + ScrollTrigger loaded from CDN — this is where GSAP genuinely runs -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --cyan: #00C6FF;
+    --purple: #7B2FF7;
+    --pink: #F107A3;
+    --gold: #F1C40F;
+    --green: #00FF99;
+    --text: #c9d1d9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .reveal { opacity: 0; y: 30; visibility: hidden; }
+
+  header {
+    text-align: center;
+    padding: 90px 20px 40px;
+  }
+  .logo {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, var(--cyan), var(--purple), var(--pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+  .tagline { font-size: 1.25rem; opacity: 0.8; margin-bottom: 30px; }
+
+  .btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 28px;
+    border: 2px solid var(--cyan);
+    color: var(--cyan);
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .btn:hover { transform: scale(1.08); }
+
+  section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; }
+  h2 { font-size: 2rem; margin-bottom: 40px; text-align: center; color: #fff; }
+
+  /* Medals */
+  .medals { display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; margin-bottom: 60px; }
+  .medal {
+    width: 170px;
+    position: relative;
+    text-align: center;
+  }
+  .medal .ring {
+    width: 120px; height: 120px;
+    border: 8px solid transparent;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    position: relative;
+  }
+  .medal.gold .ring { border-top-color: var(--gold); border-right-color: var(--gold); }
+  .medal.silver .ring { border-top-color: #c9d1d9; border-right-color: #c9d1d9; }
+  .medal.bronze .ring { border-top-color: #CD7F32; border-right-color: #CD7F32; }
+  .medal emoji { font-size: 3rem; display: block; margin: -30px auto 10px; z-index: 2; position: relative; }
+  .medal label { font-weight: 700; font-size: 0.95rem; }
+
+  /* Shake button */
+  .shake-box {
+    text-align: center; margin: 60px 0;
+  }
+  #shakeBtn {
+    padding: 18px 40px; font-size: 1.2rem; font-weight: 800;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    color: #fff; border: none; border-radius: 14px;
+    cursor: pointer; box-shadow: 0 0 25px rgba(123,47,247,0.5);
+  }
+
+  /* Marquee */
+  .marquee {
+    overflow: hidden; white-space: nowrap;
+    background: #161b22; border: 1px solid #30363d;
+    border-radius: 12px; padding: 20px 0; margin: 40px 0;
+  }
+  .marquee-track { display: inline-block; }
+  .marquee span {
+    display: inline-block; padding: 0 24px;
+    font-family: 'Courier New', monospace; font-weight: 800;
+    font-size: 1.2rem; color: var(--cyan);
+  }
+
+  /* Cards grid */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+  .card {
+    background: var(--card); border: 1px solid #30363d;
+    border-radius: 14px; padding: 28px; text-align: center;
+    border-top: 4px solid transparent;
+  }
+  .card h3 { color: #fff; margin-bottom: 10px; }
+  .card p { font-size: 0.95rem; opacity: 0.75; margin-bottom: 18px; }
+  .card .tech { display: inline-block; background: #21262d; padding: 4px 12px;
+    border-radius: 6px; font-size: 0.85rem; margin: 2px; }
+
+  footer { text-align: center; padding: 60px 20px; opacity: 0.5; font-size: 0.9rem; border-top: 1px solid #30363d; }
+
+  @media (max-width: 640px) {
+    .logo { font-size: 2rem; }
+    .medal { width: 140px; }
+    .medal .ring { width: 90px; height: 90px; }
+    .medal emoji { font-size: 2rem; margin: -24px auto 8px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">HARIHARAN HSL</div>
+  <div class="tagline">Full Stack Developer &bull; MERN Stack &bull; AI Builder</div>
+  <a href="https://github.com/hariharan-hsl" class="btn">View GitHub Profile</a>
+  <a href="README.md" class="btn" style="border-color:var(--pink);color:var(--pink)">README (GitHub-native)</a>
+</header>
+
+<section id="medals">
+  <h2>🏆 Gold Medals &amp; Achievements</h2>
+  <div class="medals">
+    <div class="medal gold">
+      <div class="ring"></div>
+      <span class="emoji">🥇</span>
+      <label>GOLD · Web Development</label>
+    </div>
+    <div class="medal gold">
+      <div class="ring"></div>
+      <span class="emoji">🥇</span>
+      <label>GOLD · MERN Stack</label>
+    </div>
+    <div class="medal gold">
+      <div class="ring"></div>
+      <span class="emoji">🥇</span>
+      <label>GOLD · AI Builder</label>
+    </div>
+    <div class="medal silver">
+      <div class="ring"></div>
+      <span class="emoji">🥈</span>
+      <label>SILVER · UI/UX Design</label>
+    </div>
+    <div class="medal bronze">
+      <div class="ring"></div>
+      <span class="emoji">🥉</span>
+      <label>BRONZE · Backend API</label>
+    </div>
+  </div>
+</section>
+
+<section id="shake">
+  <h2>💥 Shake Functionality</h2>
+  <div class="shake-box">
+    <button id="shakeBtn">Click to Shake</button>
+    <p style="margin-top:14px;opacity:0.7">GSAP shake effect (click repeatedly)</p>
+  </div>
+</section>
+
+<section id="marquee">
+  <h2>⚡ Smooth Marquee</h2>
+  <div class="marquee">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>🚀 Featured Projects (chat app removed)</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🏥 Healthcare Management</h3>
+      <p>MERN stack, JWT auth, role-based access.</p>
+      <span class="tech">React</span><span class="tech">Node.js</span><span class="tech">MongoDB</span>
+    </div>
+    <div class="card">
+      <h3>🛒 BlueShell E-commerce</h3>
+      <p>Full-stack e-commerce with secure payments.</p>
+      <span class="tech">React</span><span class="tech">Express</span><span class="tech">Tailwind</span>
+    </div>
+    <div class="card">
+      <h3>🎬 FlixStream OTT</h3>
+      <p>Netflix clone with TMDB API &amp; watchlists.</p>
+      <span class="tech">React</span><span class="tech">Node.js</span><span class="tech">TMDB</span>
+    </div>
+    <div class="card">
+      <h3>📈 StockPulse AI</h3>
+      <p>BiLSTM/BiGRU stock forecasting &amp; sentiment.</p>
+      <span class="tech">Flask</span><span class="tech">BiLSTM</span><span class="tech">React</span>
+    </div>
+    <div class="card">
+      <h3>🏠 House Construction</h3>
+      <p>Responsive interior design frontend.</p>
+      <span class="tech">HTML</span><span class="tech">CSS</span><span class="tech">Bootstrap</span>
+    </div>
+  </div>
+</section>
+
+<section id="analytics">
+  <h2>📊 GitHub Analytics</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🔥 Streak</h3>
+      <p>Contribution fire — keep it going.</p>
+      <span class="tech">GitHub</span><span class="tech">Consistency</span>
+    </div>
+    <div class="card">
+      <h3>🏆 Trophies</h3>
+      <p>GitHub profile trophies unlocked.</p>
+      <span class="tech">Achievements</span>
+    </div>
+    <div class="card">
+      <h3>🐍 Snake</h3>
+      <p>Animated contribution snake.</p>
+      <span class="tech">SVG</span><span class="tech">Animation</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Hariharan HSL &bull; Full Stack Developer &bull; Pondicherry, India &bull;
+  <a href="mailto:hariharanhsl366@gmail.com" style="color:var(--cyan);text-decoration:none"> hariharanhsl366@gmail.com </a>
+</footer>
+
+<script>
+  gsap.registerPlugin(ScrollTrigger);
+
+  // 1) Entrance: header elements stagger in
+  gsap.from(".logo", { duration: 1, y: -40, opacity: 0, ease: "back.out(1.7)" });
+  gsap.from(".tagline", { duration: 1, y: 20, opacity: 0, delay: 0.3, ease: "power3.out" });
+  gsap.from(".btn", { duration: 0.8, scale: 0.8, opacity: 0, stagger: 0.2, delay: 0.6, ease: "back.out(1.7)" });
+
+  // 2) Reveal sections on scroll
+  gsap.utils.toArray(".reveal").forEach(el => {
+    gsap.from(el, {
+      scrollTrigger: { trigger: el, start: "top 80%", toggleActions: "play none none reverse" },
+      duration: 0.9, y: 40, opacity: 0, ease: "power3.out"
+    });
+  });
+
+  // 3) Medals: staggered entrance + pulsing rings
+  gsap.from(".medal", {
+    scrollTrigger: { trigger: "#medals", start: "top 75%" },
+    duration: 0.9, scale: 0.6, opacity: 0, stagger: 0.15, ease: "back.out(1.7)"
+  });
+  gsap.to(".medal .ring", {
+    rotate: 360, duration: 3, repeat: -1, ease: "linear", stagger: 0.2, transformOrigin: "50% 50%"
+  });
+  gsap.to(".medal emoji", {
+    y: -10, repeat: -1, yoyo: true, duration: 1.5, ease: "sine.inOut", stagger: 0.3
+  });
+
+  // 4) Shake functionality: GSAP shake on click
+  const shakeBtn = document.getElementById("shakeBtn");
+  shakeBtn.addEventListener("click", () => {
+    gsap.to(shakeBtn, {
+      x: [-10, 10, -8, 8, -5, 5, 0],
+      duration: 0.5,
+      ease: "power1.inOut",
+      onComplete: () => shakeBtn.textContent = "Shaken! ✔",
+    });
+    setTimeout(() => shakeBtn.textContent = "Click to Shake", 1400);
+  });
+
+  // Continuous gentle float so the button feels alive
+  gsap.to(shakeBtn, { y: [-6, 6, -6, 0], duration: 2.5, repeat: -1, ease: "sine.inOut" });
+
+  // 5) Marquee: seamless horizontal scroll (GSAP)
+  const track = document.getElementById("marqueeTrack");
+  const items = [
+    "REACT", "NODE.JS", "EXPRESS", "MONGODB", "NEXT.JS", "TAILWIND", "PYTHON",
+    "FLASK", "GIT", "DOCKER", "AWS", "FIREBASE", "REACT", "NODE.JS", "EXPRESS",
+    "MONGODB", "NEXT.JS", "TAILWIND", "PYTHON", "FLASK", "GIT", "DOCKER"
+  ];
+  track.innerHTML = items.map(i => `<span>${i}</span>`).join("");
+  const totalWidth = track.scrollWidth;
+  gsap.to(track, {
+    x: -totalWidth / 2,
+    duration: 20,
+    repeat: -1,
+    ease: "linear"
+  });
+
+  // 6) Cards: staggered scroll reveal
+  gsap.from(".card", {
+    scrollTrigger: { trigger: "#projects", start: "top 75%" },
+    duration: 0.8, y: 40, opacity: 0, stagger: 0.12, ease: "power3.out"
+  });
+  gsap.from("#shake h2, #marquee h2, #analytics h2", {
+    scrollTrigger: { start: "top 80%" },
+    duration: 0.8, y: 30, opacity: 0, stagger: 0.2, ease: "power3.out"
+  });
+</script>
+
+</body>
+</html>

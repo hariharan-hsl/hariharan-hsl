@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-label="scrolling tech stack marquee">
+  <style>
+    .track { animation: slide 22s linear infinite; }
+    @keyframes slide {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-1050px); }
+    }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="64" rx="12" fill="#0d1117" opacity="0.9"/>
+  <rect x="1" y="1" width="998" height="62" rx="12" fill="none" stroke="#7B2FF7" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <g class="track" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="bold" dominant-baseline="middle">
+    <!-- copy 1 -->
+    <g y="0">
+      <text x="20"    y="34" fill="#00C6FF">REACT</text>
+      <text x="105"   y="34" fill="#7B2FF7">NODE.JS</text>
+      <text x="205"   y="34" fill="#F107A3">EXPRESS</text>
+      <text x="305"   y="34" fill="#00C6FF">MONGODB</text>
+      <text x="415"   y="34" fill="#7B2FF7">NEXT.JS</text>
+      <text x="510"   y="34" fill="#F107A3">TAILWIND</text>
+      <text x="620"   y="34" fill="#00C6FF">PYTHON</text>
+      <text x="710"   y="34" fill="#7B2FF7">FLASK</text>
+      <text x="785"   y="34" fill="#F107A3">GIT</text>
+      <text x="840"   y="34" fill="#00C6FF">DOCKER</text>
+      <text x="935"   y="34" fill="#7B2FF7">AWS</text>
+      <text x="995"   y="34" fill="#F107A3">FIREBASE</text>
+    </g>
+    <!-- copy 2 (seamless loop) -->
+    <g>
+      <text x="1070"  y="34" fill="#00C6FF">REACT</text>
+      <text x="1155"  y="34" fill="#7B2FF7">NODE.JS</text>
+      <text x="1255"  y="34" fill="#F107A3">EXPRESS</text>
+      <text x="1355"  y="34" fill="#00C6FF">MONGODB</text>
+      <text x="1465"  y="34" fill="#7B2FF7">NEXT.JS</text>
+      <text x="1560"  y="34" fill="#F107A3">TAILWIND</text>
+      <text x="1670"  y="34" fill="#00C6FF">PYTHON</text>
+      <text x="1760"  y="34" fill="#7B2FF7">FLASK</text>
+      <text x="1835"  y="34" fill="#F107A3">GIT</text>
+      <text x="1890"  y="34" fill="#00C6FF">DOCKER</text>
+      <text x="1985"  y="34" fill="#7B2FF7">AWS</text>
+      <text x="2045"  y="34" fill="#F107A3">FIREBASE</text>
+    </g>
+  </g>
+</svg>
