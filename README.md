@@ -412,15 +412,14 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
   <img width="70%" src="https://streak-stats.demolab.com/?user=hariharan-hsl&theme=tokyonight&hide_border=true&date_format=%5B.Y.%5Dn.j" alt="GitHub streak"/>
 
   <!-- Animated GIF contribution graph -->
-  <img width="100%" src="https://raw.githubusercontent.com/hariharan-hsl/hariharan-hsl/output/dist/ocean.gif" alt="Animated contribution graph (GIF)"/>
+  <img width="100%" src="https://raw.githubusercontent.com/hariharan-hsl/github-Profile/output/dist/ocean.gif" alt="Animated contribution graph (GIF)"/>
 
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hariharan-hsl&bg_color=0d1117&color=00c6ff&line=7b2ff7&point=f107a3&area=true&hide_border=true" alt="Contribution activity graph"/>
 
   <img width="100%" src="https://github-profile-trophy.vercel.app/?username=hariharan-hsl&theme=tokyonight&no-frame=true&no-bg=true&row=2&column=7&margin-w=8&margin-h=8" alt="GitHub trophies"/>
 
   <h3>🐍 My Contribution Snake</h3>
-  <!-- Generated automatically by .github/workflows/snake.yml -->
-  <img src="snake.yml" width="100%" alt="Contribution snake animation"/>
+  <img src="https://raw.githubusercontent.com/hariharan-hsl/github-Profile/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
