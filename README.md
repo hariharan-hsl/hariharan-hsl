@@ -25,7 +25,7 @@
   <br/><br/>
 
   <!-- ========== STATUS BADGE ========== -->
-  <img src="assets/status.svg" alt="Open to software engineer roles" height="72"/>
+  <img src="status.svg" alt="Open to software engineer roles" height="72"/>
 
   <br/><br/>
 
@@ -70,7 +70,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== ABOUT ME ========== -->
 <h2 id="about" align="center">👨‍💻 ABOUT ME</h2>
@@ -122,7 +122,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=1600&pause=600&color=00FF99&center=true&vCenter=true&width=800&height=210&lines=%24+whoami;Hariharan+HSL;%24+developer+--role;Full+Stack+Developer;%24+skills+--show;React+Node.js+Express+MongoDB;%24+project+--launch;FlixStream+OTT+Platform;%24+mission;Build+Amazing+Applications;%24+status;Always+Learning+%E2%9C%85;%24+motto;Code+Create+Innovate+%F0%9F%92%BB" alt="Terminal animation"/>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== EXPERIENCE ========== -->
 <h2 id="experience" align="center">💼 EXPERIENCE &amp; LEARNING JOURNEY</h2>
@@ -151,13 +151,13 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== SKILLS ========== -->
 <h2 id="skills" align="center">🛠️ TECHNICAL SKILLS</h2>
 
 <div align="center">
-  <img src="assets/skills-marquee.svg" width="100%" alt="Scrolling animated tech stack marquee"/>
+  <img src="skills-marquee.svg" width="100%" alt="Scrolling animated tech stack marquee"/>
 </div>
 
 <br/>
@@ -196,7 +196,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
   <img src="https://img.shields.io/badge/BiLSTM%20%2F%20BiGRU-Deep%20Learning-8B5CF6?style=for-the-badge&labelColor=0d1117" alt="Deep learning"/>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== PROJECTS ========== -->
 <h2 id="projects" align="center">🚀 FEATURED PROJECTS</h2>
@@ -291,7 +291,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1700&pause=500&color=F107A3&center=true&vCenter=true&width=720&lines=Think+%F0%9F%A7%A0;Design+%F0%9F%8E%A8;Develop+%F0%9F%92%BB;Debug+%F0%9F%94%A7;Deploy+%F0%9F%9A%80;Repeat+%E2%9C%A8" alt="Workflow animation"/>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== WORKFLOW ========== -->
 <h2 id="workflow" align="center">🔄 DEVELOPMENT WORKFLOW</h2>
@@ -323,14 +323,14 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
   </table>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== ACHIEVEMENTS ========== -->
 <h2 id="achievements" align="center">🏆 ACHIEVEMENTS, MEDALS &amp; CERTIFICATIONS</h2>
 
 <div align="center">
   <h3>🥇 Animated Gold Medals &amp; Achievement Bar</h3>
-  <img src="assets/medal-bar.svg" width="100%" alt="Animated gold, silver and bronze achievement medals"/>
+  <img src="medal-bar.svg" width="100%" alt="Animated gold, silver and bronze achievement medals"/>
 </div>
 
 <br/>
@@ -361,7 +361,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 <!-- ========== SHAKE FUNCTIONALITY ========== -->
 <div align="center">
   <h3>💥 Shake Functionality</h3>
-  <img src="assets/shake-badge.svg" alt="Shake functionality badge" width="360"/>
+  <img src="shake-badge.svg" alt="Shake functionality badge" width="360"/>
   <p><i>Continuous shake animation powered by SVG SMIL — runs natively on GitHub.</i></p>
 </div>
 
@@ -401,7 +401,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== ANALYTICS ========== -->
 <h2 id="analytics" align="center">📊 GITHUB ANALYTICS</h2>
@@ -431,7 +431,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== CODING PROFILES ========== -->
 <h2 id="coding" align="center">💻 CODING PROFILES</h2>
@@ -443,7 +443,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
   <a href="https://www.geeksforgeeks.org/user/hariharan-hsl"><img src="https://img.shields.io/badge/GeeksforGeeks-Practice-2F8D46?style=for-the-badge&labelColor=0d1117&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="animated divider"/>
+<img src="divider.svg" width="100%" alt="animated divider"/>
 
 <!-- ========== CONTACT ========== -->
 <h2 id="contact" align="center">📬 LET'S CONNECT</h2>
