@@ -1,10 +1,4 @@
-[<!-- ====================================================== -->
-<!--          HARIHARAN HSL - ANIMATED PROFILE README        -->
-<!-- ====================================================== -->
-<!-- Recommended files in repo root / assets folder:        -->
-<!--   profile-full.png, assets/status.svg,                 -->
-<!--   assets/divider.svg, assets/skills-marquee.svg        -->
-<!-- ====================================================== -->
+
 
 <div align="center">
 
@@ -12,7 +6,7 @@
 
 <br/>
 
-<img src="profile-full.png" width="460" alt="Hariharan - Full Stack MERN Developer"/>
+<!-- Add your photo: <img src="profile-full.png" width="460" alt="Hariharan - Full Stack MERN Developer"/> -->
 
 <h1>
   Hey There! I'm Hariharan
@@ -451,4 +445,3 @@ I'm always interested in collaborating, learning new technologies, and building 
 </div>
 
 </div>
-](https://github.com/hariharan-hsl/hariharan-hsl.git)
