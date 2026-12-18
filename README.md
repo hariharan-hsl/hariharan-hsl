@@ -358,14 +358,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 
 <br/>
 
-<!-- ========== SHAKE FUNCTIONALITY ========== -->
-<div align="center">
-  <h3>💥 Shake Functionality</h3>
-  <img src="shake-badge.svg" alt="Shake functionality badge" width="360"/>
-  <p><i>Continuous shake animation powered by SVG SMIL — runs natively on GitHub.</i></p>
-</div>
 
-<br/>
 
 <div align="center">
   <h3>💪 Technical Strengths</h3>
