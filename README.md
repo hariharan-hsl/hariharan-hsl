@@ -427,7 +427,7 @@ Hello! I'm **Hariharan**, a passionate Full Stack Developer specializing in the 
 
   <h3>🐍 My Contribution Snake</h3>
   <!-- Generated automatically by .github/workflows/snake.yml -->
-  <img src="https://raw.githubusercontent.com/hariharan-hsl/hariharan-hsl/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+  <img src="snake.yml" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
